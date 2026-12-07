@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Desi | Fashion Forward handloom scarves, stoles and dupattas</title>
+  <meta name="description" content="Urban Desi sells handloom scarves, stoles and dupattas to women across India. Order directly on WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Tells the stylesheet that JavaScript is running, so scroll animations can start hidden -->
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+
+  <!-- Skip link: lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Reading thread: grows across the top as you scroll -->
+  <div id="thread" class="thread" aria-hidden="true"></div>
+
+  <!-- Announcement ticker: scrolls sideways. script.js copies the line once so the loop is seamless. -->
+  <div id="announcement" class="marquee" aria-label="Handloom scarves, stoles and dupattas. Order directly on WhatsApp.">
+    <div class="marquee-track" aria-hidden="true">
+      
+      <span class="marquee-item">Handloom scarves, stoles and dupattas</span>
+      <span class="marquee-item">Order directly on WhatsApp</span>
+      <span class="marquee-item">Handloom scarves, stoles and dupattas</span>
+      <span class="marquee-item">Order directly on WhatsApp</span>
+    </div>
+  </div>
+
+  <!-- Header: menu on the left, logo in the centre, search / saved / bag on the right -->
+  <header id="site-header">
+    <div class="container header-row">
+
+      <button id="menu-button" class="header-link" type="button" aria-expanded="false" aria-controls="menu-drawer">Menu</button>
+
+      <nav class="nav-left" aria-label="Main navigation">
+        <ul>
+          <li class="has-menu">
+            <a class="header-link" href="#" data-view="shop" data-nav="shop">Shop</a>
+            <div class="mega">
+              <ul>
+                <li><a href="#" data-view="shop">All products</a></li>
+                <li><a href="#" data-view="shop" data-category="Scarves">Scarves</a></li>
+                <li><a href="#" data-view="shop" data-category="Stoles">Stoles</a></li>
+                <li><a href="#" data-view="shop" data-category="Dupattas">Dupattas</a></li>
+              </ul>
+              <a class="mega-promo tint-lime" href="#" data-view="shop" data-sort="new">
+                <p>New arrivals</p>
+              </a>
+            </div>
+          </li>
+          <li><a class="header-link" href="#" data-view="about" data-nav="about">About</a></li>
+          <li><a class="header-link" href="#" data-view="contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="logo" href="#" data-view="home"><img src="documents/logo.png" alt="Urban Desi, Fashion Forward. Go to home page." width="150" height="64"></a>
+
+      <div class="header-right">
+        <button id="search-button" class="header-link" type="button">Search</button>
+        <button id="saved-button" class="header-link hide-small" type="button">Saved <span id="saved-count">0</span></button>
+        <button id="cart-button" class="header-link" type="button">Bag <span id="cart-count">0</span></button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HOME ============================== -->
+    <div id="view-home" class="view" data-title="Urban Desi | Fashion Forward handloom scarves, stoles and dupattas">
+
+      <!-- Hero: headline on the left, a woven swatch you can recolour on the right -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow rise">Fashion Forward</span>
+            <h1 id="hero-title" class="rise r2">Urban meets <em>Desi</em></h1>
+            <p class="rise r3">Handloom scarves, stoles and dupattas.</p>
+            <div class="button-row rise r3">
+              <a class="button" href="#" data-view="shop">Shop the collection</a>
+              <a class="button button-outline" href="#" data-view="shop" data-sort="new">New arrivals</a>
+            </div>
+          </div>
+          <div class="hero-swatch rise r2">
+            <div id="hero-weave" class="weave weave-plaid weave-hero drifting cw-meadow" role="img" aria-label="A woven cloth pattern">
+              <span id="weave-name" class="weave-name">Check</span>
+            </div>
+            <div id="swatch-row" class="swatch-row" role="group" aria-label="Pick a pattern">
+              <span class="label">Pattern</span>
+            </div>
+            <a id="weave-link" class="text-link" href="#" data-view="shop" data-category="Stoles">Shop stoles</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Woven ribbon divider -->
+      <div class="ribbon weave weave-stripes drifting cw-meadow" aria-hidden="true"></div>
+
+      <!-- Value strip -->
+      <ul class="values">
+        <li><strong>Handloom</strong><span>Scarves, stoles and dupattas</span></li>
+        <li><strong>Across India</strong><span>PAN India Delivery</span></li>
+        <li><strong>Order on WhatsApp</strong><span>One message, your whole bag</span></li>
+      </ul>
+
+      <!-- Shop by type: three pieces of woven cloth. Hover to set the threads moving. -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Shop by <em>type</em></h2>
+          </div>
+          <div class="tile-grid">
+            <a class="tile reveal" href="#" data-view="shop" data-category="Scarves">
+              <img class="tile-photo" src="documents/maroon dupatta.jpeg" alt="Handloom scarf">
+
+              <div class="tile-caption"><h3>Scarves</h3><span class="tile-arrow">Shop now</span></div>
+            </a>
+            <a class="tile reveal d1" href="#" data-view="shop" data-category="Stoles">
+              <img class="tile-photo" src="documents/White with Blue Scarf.jpeg" alt="Handloom stole">
+
+              <div class="tile-caption"><h3>Stoles</h3><span class="tile-arrow">Shop now</span></div>
+            </a>
+            <a class="tile reveal d2" href="#" data-view="shop" data-category="Dupattas">
+              <img class="tile-photo" src="documents/Sea Blue Dupatta.jpeg" alt="Handloom dupatta">
+              <div class="tile-caption"><h3>Dupattas</h3><span class="tile-arrow">Shop now</span></div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Big scrolling words -->
+      <div class="big-marquee marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item"><span class="dot"></span>Handloom</span>
+          <span class="marquee-item"><span class="dot"></span>Scarves, stoles and dupattas</span>
+          <span class="marquee-item"><span class="dot"></span></span>
+        </div>
+      </div>
+
+      <!-- New arrivals: a sideways carousel filled in by script.js -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>New <em>arrivals</em></h2>
+            <div class="arrows">
+              <button id="carousel-prev" class="arrow-button" type="button" aria-label="Scroll back">&larr;</button>
+              <button id="carousel-next" class="arrow-button" type="button" aria-label="Scroll forward">&rarr;</button>
+            </div>
+          </div>
+          <div id="new-carousel" class="carousel"></div>
+          <div class="button-row reveal">
+            <a class="button button-outline" href="#" data-view="shop" data-sort="new">View all new arrivals</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story band: dark green. A photo can go on the left later (see STORY_IMAGE in script.js). -->
+      <section class="story" aria-label="About Urban Desi">
+        <div id="story-art" class="story-art"><p>Urban meets Desi</p></div>
+        <div class="story-text reveal">
+          <h2>Fashion <em>forward</em></h2>
+          <p>Urban Desi sells handloom scarves, stoles and dupattas for women across India. Order directly from us.</p>
+          <div class="button-row">
+            <a class="button button-lime" href="#" data-view="about">About Urban Desi</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- How to order -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>How to <em>order</em></h2>
+          </div>
+          <ol class="steps">
+            <li class="reveal">
+              <span class="step-number">01</span>
+              <h3>Fill your bag</h3>
+              <p>Browse the shop and add the pieces you love.</p>
+            </li>
+            <li class="reveal d1">
+              <span class="step-number">02</span>
+              <h3>Add your details</h3>
+              <p>Enter your name, phone number and delivery address.</p>
+            </li>
+            <li class="reveal d2">
+              <span class="step-number">03</span>
+              <h3>Send on WhatsApp</h3>
+              <p>A single click to send your order request via WhatsApp.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Featured pieces -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Featured <em>pieces</em></h2>
+            <a class="text-link" href="#" data-view="shop">Shop everything</a>
+          </div>
+          <div id="featured-grid" class="product-grid grid-4"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ============================== SHOP ============================== -->
+    <div id="view-shop" class="view" data-title="Shop | Urban Desi" hidden>
+
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">The collection</span>
+          <h1>Shop</h1>
+          <p>Handloom scarves, stoles and dupattas.</p>
+        </div>
+      </section>
+
+      <div class="container">
+
+        <!-- Bar: type pills on the left, filter / sort / grid size on the right -->
+        <div class="shop-bar">
+          <div id="category-pills" class="pills" role="group" aria-label="Filter by type">
+            <button class="chip-button" type="button" data-category="All" aria-pressed="true">All</button>
+            <button class="chip-button" type="button" data-category="Scarves" aria-pressed="false">Scarves</button>
+            <button class="chip-button" type="button" data-category="Stoles" aria-pressed="false">Stoles</button>
+            <button class="chip-button" type="button" data-category="Dupattas" aria-pressed="false">Dupattas</button>
+          </div>
+          <div class="shop-tools">
+            <button id="filter-toggle" class="chip-button" type="button" aria-expanded="false" aria-controls="filter-panel">Filter</button>
+            <div>
+              <label for="sort-select">Sort</label>
+              <select id="sort-select">
+                <option value="featured">Featured</option>
+                <option value="new">New arrivals first</option>
+                <option value="price-low">Price, low to high</option>
+                <option value="price-high">Price, high to low</option>
+                <option value="name-az">Name, A to Z</option>
+                <option value="name-za">Name, Z to A</option>
+              </select>
+            </div>
+            <div class="grid-toggle" role="group" aria-label="Pieces per row">
+              <span class="label">View</span>
+              <button class="grid-button" type="button" data-cols="2" aria-pressed="false" aria-label="2 per row">2</button>
+              <button class="grid-button" type="button" data-cols="3" aria-pressed="true" aria-label="3 per row">3</button>
+              <button class="grid-button" type="button" data-cols="4" aria-pressed="false" aria-label="4 per row">4</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter panel: slides open under the bar -->
+        <div id="filter-panel" class="filter-panel">
+          <div class="filter-inner">
+            <label class="check-row"><input type="checkbox" id="filter-instock"> In stock only</label>
+            <label class="check-row"><input type="checkbox" id="filter-saved"> Saved pieces only</label>
+            <div class="price-row">
+              <div>
+                <label for="filter-min">Price from (Rs.)</label>
+                <input type="number" id="filter-min" min="0" inputmode="numeric">
+              </div>
+              <div>
+                <label for="filter-max">to (Rs.)</label>
+                <input type="number" id="filter-max" min="0" inputmode="numeric">
+              </div>
+            </div>
+            <button id="filter-clear" class="button button-outline" type="button">Clear all</button>
+          </div>
+        </div>
+
+        <div class="result-line">
+          <p id="result-count" aria-live="polite"></p>
+          <div id="search-chip" class="active-chip" hidden>
+            <span id="search-chip-text"></span>
+            <button id="search-chip-clear" type="button" aria-label="Clear search">X</button>
+          </div>
+        </div>
+
+        <div id="shop-grid" class="product-grid grid-3"></div>
+
+        <div id="shop-empty" class="empty-state" hidden>
+          <h2>Nothing <em>found</em></h2>
+          <p>No pieces match your search or filters.</p>
+          <button id="empty-clear" class="button" type="button">Clear everything</button>
+        </div>
+
+        <div style="height: 96px;"></div>
+      </div>
+    </div>
+
+    <!-- ============================== ABOUT ============================== -->
+    <div id="view-about" class="view" data-title="About | Urban Desi" hidden>
+
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Fashion Forward</span>
+          <h1>About <em>Urban Desi</em></h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="reveal">
+            <h2>What we <em>do</em></h2>
+            <p>Urban Desi brings to you the finest scarves, stoles and dupattas, traditionally woven by handlooms .</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="big-marquee marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item">Urban Desi</span>
+          <span class="marquee-item"><span class="dot"></span>Fashion Forward</span
+          <span class="marquee-item"><span class="dot"></span></span>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>What we <em>make</em></h2>
+          </div>
+          <div class="make-grid">
+            <a class="reveal" href="#" data-view="shop" data-category="Scarves"><h3>Scarves</h3></a>
+            <a class="reveal d1" href="#" data-view="shop" data-category="Stoles"><h3>Stoles</h3></a>
+            <a class="reveal d2" href="#" data-view="shop" data-category="Dupattas"><h3>Dupattas</h3></a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================== CONTACT ============================== -->
+    <div id="view-contact" class="view" data-title="Contact | Urban Desi" hidden>
+
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Get in touch</span>
+          <h1>Contact</h1>
+          <p>Ask us about a piece or place an order.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="reveal">
+            <h2>Our <em>details</em></h2>
+            <dl class="contact-list">
+              <div class="contact-row"><dt>WhatsApp</dt><dd>919431214574</dd></div>
+              <div class="contact-row"><dt>Email</dt><dd>srshandlooms@gmail.com</dd></div>
+              <div class="contact-row"><dt>Instagram</dt><dd>Coming soon</dd></div>
+            </dl>
+          </div>
+          <div class="reveal d1">
+            <h2>Send a <em>message</em></h2>
+            <form class="contact-form" action="mailto:srshandlooms@gmail.com" method="post" enctype="text/plain">
+              <label for="sender-name">Your name</label>
+              <input type="text" id="sender-name" name="name" required>
+              <label for="sender-email">Your email</label>
+              <input type="email" id="sender-email" name="email" required>
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="5" required></textarea>
+              <button class="button" type="submit">Send message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ: each question slides its answer open -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Good to <em>know</em></h2>
+          </div>
+          <div class="faq reveal">
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">How do I order? <span aria-hidden="true">+</span></button>
+              <div class="faq-answer"><p>Add pieces to your bag, enter your delivery details, and tap Send bag on WhatsApp. We will confirm your order.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">Can I buy it on Amazon?<span aria-hidden="true">+</span></button>
+              <div class="faq-answer"><p>Yes, you can find our products on marketplaces like Amazon, Flipkart and Meesho.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">Return policy <span aria-hidden="true">+</span></button>
+              <div class="faq-answer"><p>Shop carefree. In case of any issues with your purchase, you can return it within 7 days of delivery.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-big">Urban <span>Desi</span></div>
+      <div class="footer-grid">
+        <div>
+          <h2>Urban Desi</h2>
+          <p>Fashion Forward. Handloom scarves, stoles and dupattas.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="#" data-view="shop">All products</a></li>
+            <li><a href="#" data-view="shop" data-category="Scarves">Scarves</a></li>
+            <li><a href="#" data-view="shop" data-category="Stoles">Stoles</a></li>
+            <li><a href="#" data-view="shop" data-category="Dupattas">Dupattas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="#" data-view="about">About us</a></li>
+            <li><a href="#" data-view="contact">Contact and questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>WhatsApp: +91 9334223627</li>
+            <li>Email: srshandlooms@gmail.com</li>
+            <li>Instagram: Coming soon</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Urban Desi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" type="button" aria-label="Back to top">Top</button>
+
+  <!-- Shared dark backdrop for the bag, menu and search panels -->
+  <div id="scrim"></div>
+
+  <!-- Mobile menu: slides in from the left -->
+  <aside id="menu-drawer" class="drawer drawer-left" aria-label="Menu" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Menu</h2>
+      <button id="menu-close" class="close-button" type="button" aria-label="Close menu">X</button>
+    </div>
+    <div class="drawer-body menu-links">
+      <a href="#" data-view="home">Home</a>
+      <a href="#" data-view="shop">All products</a>
+      <a href="#" data-view="shop" data-category="Scarves">Scarves</a>
+      <a href="#" data-view="shop" data-category="Stoles">Stoles</a>
+      <a href="#" data-view="shop" data-category="Dupattas">Dupattas</a>
+      <a href="#" data-view="about">About</a>
+      <a href="#" data-view="contact">Contact</a>
+      <p style="margin-top: 24px;"><button id="menu-saved" class="link-button" type="button">Saved pieces</button></p>
+    </div>
+  </aside>
+
+  <!-- Search panel: drops down from the top -->
+  <div id="search-panel" class="search-panel" role="dialog" aria-label="Search" aria-hidden="true">
+    <div class="search-inner">
+      <form id="search-form" class="search-top" role="search">
+        <label class="visually-hidden" for="search-input">Search products</label>
+        <input id="search-input" type="search" placeholder="Search" autocomplete="off">
+        <button id="search-close" class="close-button" type="button" aria-label="Close search">X</button>
+      </form>
+      <div class="search-chips">
+        <span class="label">Popular</span>
+        <button class="chip-button" type="button" data-query="Scarves">Scarves</button>
+        <button class="chip-button" type="button" data-query="Stoles">Stoles</button>
+        <button class="chip-button" type="button" data-query="Dupattas">Dupattas</button>
+      </div>
+      <div id="search-results"></div>
+      <div class="button-row"><button id="search-all" class="button button-outline" type="button">See all results</button></div>
+    </div>
+  </div>
+
+  <!-- Quick view popup: filled in by script.js -->
+  <div id="qv-overlay" class="overlay" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="qv-name">
+      <button id="qv-close" class="close-button" type="button" aria-label="Close">X</button>
+      <div class="gallery">
+        <div id="qv-thumbs" class="gallery-thumbs"></div>
+        <div id="qv-main" class="gallery-main"></div>
+      </div>
+      <div class="dialog-body">
+        <span id="qv-category" class="eyebrow"></span>
+        <h2 id="qv-name"></h2>
+        <p id="qv-price" class="dialog-price"></p>
+        <p id="qv-desc"></p>
+        <dl class="detail-list">
+          <div><dt>Colour</dt><dd id="qv-colour"></dd></div>
+          <div><dt>Fabric</dt><dd id="qv-fabric"></dd></div>
+        </dl>
+        <div class="qty-row">
+          <button id="qv-minus" class="qty-button" type="button" aria-label="One less">-</button>
+          <span id="qv-qty" class="qty-number">1</span>
+          <button id="qv-plus" class="qty-button" type="button" aria-label="One more">+</button>
+        </div>
+        <div class="dialog-actions">
+          <button id="qv-add" class="button" type="button">Add to bag</button>
+          <a id="qv-order" class="button button-outline" href="#" target="_blank" rel="noopener">Order this on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bag drawer: two steps, Bag then Details, then the WhatsApp link -->
+  <aside id="cart-drawer" class="drawer drawer-right" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="cart-title">Your <em>bag</em></h2>
+      <button id="cart-close" class="close-button" type="button" aria-label="Close bag">X</button>
+    </div>
+    <div class="steps-bar" aria-hidden="true">
+      <span id="step-1" class="done">1 Bag</span>
+      <span id="step-2">2 Details</span>
+      <span id="step-3">3 WhatsApp</span>
+    </div>
+    <div class="drawer-body">
+
+      <div id="cart-panel-1" class="cart-panel">
+        <p id="cart-empty">Your bag is empty. Add a piece from the shop.</p>
+        <ul id="cart-list"></ul>
+        <p id="cart-total" class="cart-total"></p>
+        <button id="cart-next" class="button" type="button">Continue to details</button>
+        <p style="margin-top: 12px;"><button id="cart-continue" class="link-button" type="button">Continue shopping</button></p>
+      </div>
+
+      <div id="cart-panel-2" class="cart-panel" hidden>
+        <form id="order-form" class="drawer-form">
+          <label for="buyer-name">Your name</label>
+          <input type="text" id="buyer-name" autocomplete="name">
+          <label for="buyer-phone">Mobile number</label>
+          <input type="tel" id="buyer-phone" autocomplete="tel">
+          <label for="buyer-address">Address</label>
+          <textarea id="buyer-address" rows="2" autocomplete="street-address"></textarea>
+          <label for="buyer-city">City</label>
+          <input type="text" id="buyer-city" autocomplete="address-level2">
+          <label for="buyer-pin">PIN code</label>
+          <input type="text" id="buyer-pin" inputmode="numeric" maxlength="6" autocomplete="postal-code">
+          <label for="buyer-note">Note (optional)</label>
+          <textarea id="buyer-note" rows="2"></textarea>
+          <a id="send-order" class="button" href="#" target="_blank" rel="noopener">Send bag on WhatsApp</a>
+          <p id="cart-error" class="form-error" role="alert"></p>
+          <button id="cart-back" class="link-button" type="button">Back to bag</button>
+        </form>
+      </div>
+
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
