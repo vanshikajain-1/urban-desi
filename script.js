@@ -19,17 +19,17 @@ const WHATSAPP_NUMBER = "919431214574";
 // image: file name inside the images folder (for example "images/red-stole.jpg"), or "" until the photo is ready.
 // inStock: true or false.   isNew: true puts the piece in New arrivals.
 const products = [
-  { id: 1, name: "Baby Pink Cotton Scarf",   category: "Scarves",  price: 499, image: "documents/pink dupatta.jpeg", colour: "Pink", fabric: "Cotton", description: "Pure Cotton Baby Pink Scarf", inStock: true, isNew: true },
-  { id: 2, name: "Maroon Cotton Scarf",   category: "Scarves",  price: 499, image: "documents/maroon dupatta.jpeg", colour: "Maroon", fabric: "Cotton", description: "Pure Cotton Maroon Scarf", inStock: true, isNew: false },
-  { id: 3, name: "Navy Blue Cotton Scarf",   category: "Scarves",  price: 499, image: "documents/blue dupatta.jpeg", colour: "Navy Blue", fabric: "Cotton", description: "Pure Cotton Navy Blue Scarf", inStock: true, isNew: true },
-  { id: 4, name: "White Cotton Stole with Blue Pom Pom",   category: "Stoles",   price: 499, image: "documents/White with Blue Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Blue Pom Pom", inStock: true, isNew: false },
-  { id: 5, name: "White Cotton Stole with Pink Pom Pom",   category: "Stoles",   price: 499, image: "documents/White with Pink Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Pink Pom Pom", inStock: true, isNew: false },
-  { id: 6, name: "White Cotton Stole with Yellow Pom Pom",   category: "Stoles",   price: 499, image: "documents/White with Yellow Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Yellow Pom Pom", inStock: true, isNew: false },
-  { id: 7, name: "White Cotton Stole with Grey Pom Pom",   category: "Stoles",price: 499, image: "documents/White with Grey Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Grey Pom Pom", inStock:true, isNew:false },
-  { id: 8, name: "Sea Green Cotton Dupatta", category: "Dupattas", price: 599, image:"documents/Sea Blue Dupatta.jpeg", colour:"Sea Green", fabric:"Cotton", description:"Pure Cotton Sea Green Dupatta", inStock:true, isNew:false },
-  { id: 9, name: "Yellow Cotton Dupatta", category: "Dupattas", price: 599, image: "documents/Yellow Dupatta.jpeg", colour: "Yellow", fabric: "Cotton", description: "Pure Cotton Yellow Dupatta", inStock: true, isNew: true },
-  { id: 10, name: "Red Cotton Dupatta", category: "Dupattas", price: 599, image: "documents/Red Dupatta.jpeg", colour: "Red", fabric: "Cotton", description:"Pure Cotton Red Dupatta", inStock: true, isNew: false },
-  { id: 11, name: "Pista Green Dupatta", category: "Dupattas", price: 599, image: "documents/Pista Green Dupatta.jpeg", colour:"Pista Green", fabric: "Cotton", description:"Pure Cotton Pista Green Dupatta", inStock: true, isNew: true }
+  { id: 1, name: "Baby Pink Cotton Scarf",   category: "Scarves",  price: 499, image: "images/pink dupatta.jpeg", colour: "Pink", fabric: "Cotton", description: "Pure Cotton Baby Pink Scarf", inStock: true, isNew: true },
+  { id: 2, name: "Maroon Cotton Scarf",   category: "Scarves",  price: 499, image: "images/maroon dupatta.jpeg", colour: "Maroon", fabric: "Cotton", description: "Pure Cotton Maroon Scarf", inStock: true, isNew: false },
+  { id: 3, name: "Navy Blue Cotton Scarf",   category: "Scarves",  price: 499, image: "images/blue dupatta.jpeg", colour: "Navy Blue", fabric: "Cotton", description: "Pure Cotton Navy Blue Scarf", inStock: true, isNew: true },
+  { id: 4, name: "White Cotton Stole with Blue Pom Pom",   category: "Stoles",   price: 499, image: "images/White with Blue Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Blue Pom Pom", inStock: true, isNew: false },
+  { id: 5, name: "White Cotton Stole with Pink Pom Pom",   category: "Stoles",   price: 499, image: "images/White with Pink Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Pink Pom Pom", inStock: true, isNew: false },
+  { id: 6, name: "White Cotton Stole with Yellow Pom Pom",   category: "Stoles",   price: 499, image: "images/White with Yellow Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Yellow Pom Pom", inStock: true, isNew: false },
+  { id: 7, name: "White Cotton Stole with Grey Pom Pom",   category: "Stoles",price: 499, image: "images/White with Grey Scarf.jpeg", colour: "White", fabric: "Cotton", description: "Pure Cotton White Stole with Grey Pom Pom", inStock:true, isNew:false },
+  { id: 8, name: "Sea Green Cotton Dupatta", category: "Dupattas", price: 599, image:"images/Sea Blue Dupatta.jpeg", colour:"Sea Green", fabric:"Cotton", description:"Pure Cotton Sea Green Dupatta", inStock:true, isNew:false },
+  { id: 9, name: "Yellow Cotton Dupatta", category: "Dupattas", price: 599, image: "images/Yellow Dupatta.jpeg", colour: "Yellow", fabric: "Cotton", description: "Pure Cotton Yellow Dupatta", inStock: true, isNew: true },
+  { id: 10, name: "Red Cotton Dupatta", category: "Dupattas", price: 599, image: "images/Red Dupatta.jpeg", colour: "Red", fabric: "Cotton", description:"Pure Cotton Red Dupatta", inStock: true, isNew: false },
+  { id: 11, name: "Pista Green Dupatta", category: "Dupattas", price: 599, image: "images/Pista Green Dupatta.jpeg", colour:"Pista Green", fabric: "Cotton", description:"Pure Cotton Pista Green Dupatta", inStock: true, isNew: true }
 ];
 
 // What the visitor has chosen so far. It lives in memory, so it resets when the page is refreshed.
